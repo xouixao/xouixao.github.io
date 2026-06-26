@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Темпорариум — настольная игра</title>
+  <meta name="description" content="Футуристичный промо-сайт настольной игры Темпорариум: главная, правила, история мира и контакты." />
+  <link rel="icon" href="assets/temporarium-mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="boot-screen" id="bootScreen" aria-hidden="true">
+    <div class="boot-grid"></div>
+    <div class="boot-content">
+      <h1 class="boot-title">ТЕМПОРАРИУМ</h1>
+      <div class="boot-credit" id="bootCredit">
+        <img src="assets/patriot-logo.svg" alt="Логотип центра Патриот" />
+        <span>Разработано центром «Патриот»</span>
+      </div>
+    </div>
+    <div class="boot-scanline"></div>
+  </div>
+
+  <div class="page-shell" id="pageShell">
+    <header class="topbar">
+      <a href="#home" class="brand" data-route="home" aria-label="Темпорариум — главная">
+        <span class="brand-knot"></span>
+        <span class="brand-copy">
+          <b>ТЕМПОРАРИУМ</b>
+          <small>симуляция личности</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Навигация по сайту">
+        <a href="#home" data-route="home">Главная</a>
+        <a href="#rules" data-route="rules">Правила</a>
+        <a href="#cards" data-route="cards">Карты</a>
+        <a href="#lore" data-route="lore">Мир</a>
+        <a href="#contacts" data-route="contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page active" id="home" data-page="home">
+        <div class="hero">
+          <div class="hero-copy panel">
+            <div class="eyebrow-row">
+              <span class="eyebrow-chip">TEMPORARIUM / CORE SCENARIO</span>
+              <span class="eyebrow-line"></span>
+            </div>
+
+            <h2 class="hero-title">Что нужно чтобы вдохнуть в машину жизнь?</h2>
+
+            <p class="hero-lead">
+              «Темпорариум» — настольная игра о проекте, в котором искусственный интеллект пытается собрать полноценную личность из исторических следов, провалов памяти и ложных воспоминаний.
+            </p>
+
+            <p class="hero-text">
+              Внутри симуляции восстановленные личности сталкиваются друг с другом в бесчисленных циклах борьбы. Игроки получают личность, эхо и скрытую принадлежность к фракции, а каждая партия становится ещё одной попыткой системы понять, можно ли создать живое сознание из памяти, конфликта и выбора.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#rules" data-route="rules">Открыть правила</a>
+              <a class="button button-secondary" href="#lore" data-route="lore">История мира</a>
+            </div>
+
+            <div class="metrics">
+              <article>
+                <span>01</span>
+                <b>Личности</b>
+                <p>исторические фигуры, восстановленные машиной не полностью</p>
+              </article>
+              <article>
+                <span>02</span>
+                <b>Эхо</b>
+                <p>ложные воспоминания, закрывающие пробелы сознания</p>
+              </article>
+              <article>
+                <span>03</span>
+                <b>Циклы</b>
+                <p>итерации столкновений, на которых обучается система</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual panel">
+            <div class="visual-hud">
+              <div class="hud-topline">
+                <span>OBJECT / GAME CASE</span>
+                <span>MODEL / FIELD READY</span>
+              </div>
+
+              <div class="case-stage">
+                <div class="case-orbit orbit-a"></div>
+                <div class="case-orbit orbit-b"></div>
+                <div class="case-orbit orbit-c"></div>
+
+                <div class="case-map" aria-label="Внутренний вид коробки игры Темпорариум с маркерами">
+                  <img src="assets/box-inner-render.png" alt="Внутренний вид коробки игры Темпорариум" class="case-image" />
+
+                  <span class="case-marker marker-decks" style="--x: 26.4%; --y: 34.2%;">
+                    <span class="marker-pin"></span>
+                    <span class="marker-label">колоды фракций</span>
+                  </span>
+
+                  <span class="case-marker marker-dice" style="--x: 33.4%; --y: 18.8%;">
+                    <span class="marker-pin"></span>
+                    <span class="marker-label">верхний счётчик</span>
+                  </span>
+
+                  <span class="case-marker marker-weapons" style="--x: 37.0%; --y: 55.2%;">
+                    <span class="marker-pin"></span>
+                    <span class="marker-label">оружие</span>
+                  </span>
+
+                  <span class="case-marker marker-cover" style="--x: 74.2%; --y: 43.5%;">
+                    <span class="marker-pin"></span>
+                    <span class="marker-label">поле сброса</span>
+                  </span>
+
+                  <span class="case-marker marker-bottom" style="--x: 22.0%; --y: 68.2%;">
+                    <span class="marker-pin"></span>
+                    <span class="marker-label">нижний счётчик</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class="hud-footer">
+                <div>
+                  <small>Артефакт</small>
+                  <b>Коробка / внутренний модуль</b>
+                </div>
+                <div>
+                  <small>Статус</small>
+                  <b>Контрольный образ изделия · модуль хранения подтверждён</b>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="rules" data-page="rules">
+        <div class="section-grid">
+          <aside class="section-sticky panel">
+            <span class="section-code">RULES / 0.9</span>
+            <h2>Правила</h2>
+            <p>Страница собрана как терминал симуляции: сначала быстрый вход, затем пример определения фракции и основные блоки хода.</p>
+            <div class="side-index">
+              <a href="#rule-faction">Определение фракции</a>
+              <a href="#rule-turn">Ход игрока</a>
+              <a href="#rule-weapons">Оружие</a>
+              <a href="#rule-victory">Победа</a>
+            </div>
+          </aside>
+
+          <div class="section-flow">
+            <article class="rules-hero panel">
+              <div>
+                <span class="eyebrow-chip">SETUP / START STATE</span>
+                <h3>В начале партии у игрока есть 3 опорные карты</h3>
+                <p>Одна личность и две карты эхо формируют скрытую принадлежность. Личность сама по себе не гарантирует фракцию: решает большинство сфер среди трёх опорных карт.</p>
+              </div>
+              <div class="setup-mini">
+                <span>1× личность</span>
+                <span>2× эхо</span>
+                <span>1× событие</span>
+              </div>
+            </article>
+
+            <article class="faction-example panel" id="rule-faction">
+              <div class="example-head">
+                <span class="section-code">EXAMPLE / FACTION DETECTION</span>
+                <h3>Пример определения фракции</h3>
+                <p>В примере личность относится к военному контуру, но по бокам лежат два эхо политики. Большинство получает политика: игрок скрыто принадлежит к политикам, даже если открытая личность говорит о другом прошлом.</p>
+              </div>
+
+              <div class="faction-cards" aria-label="Пример из двух карт эхо по бокам и личности в центре">
+                <figure class="sample-card tilt-left">
+                  <img src="assets/cards/echo-politics.png" alt="Карта эхо политики" />
+                  <figcaption>Эхо / политика</figcaption>
+                </figure>
+                <figure class="sample-card personality-main">
+                  <img src="assets/cards/personality-ungern.png" alt="Карта личности Роман Унгерн-Штернберг" />
+                  <figcaption>Личность / военный контур</figcaption>
+                </figure>
+                <figure class="sample-card tilt-right">
+                  <img src="assets/cards/echo-politics.png" alt="Карта эхо политики" />
+                  <figcaption>Эхо / политика</figcaption>
+                </figure>
+              </div>
+
+              <div class="score-line">
+                <div><b>Политика</b><span>2 сигнала</span></div>
+                <div><b>Военное дело</b><span>1 сигнал</span></div>
+                <div class="result"><b>Итог</b><span>фракция: политики</span></div>
+              </div>
+            </article>
+
+            <div class="rule-cards-grid" id="rule-turn">
+              <article class="rule-card panel">
+                <span>01</span>
+                <h3>Если ты не вооружён</h3>
+                <p>Выбери одно действие: подсмотреть эхо другого игрока, вооружиться из доступного оружия или взять событие из колоды.</p>
+              </article>
+              <article class="rule-card panel">
+                <span>02</span>
+                <h3>Если ты вооружён</h3>
+                <p>Выбери одно действие: бросить оружие, сменить цель, если оружие требует цель, или применить оружие.</p>
+              </article>
+              <article class="rule-card panel">
+                <span>03</span>
+                <h3>Жизни и раскрытие</h3>
+                <p>У игрока 2 жизни. При смерти он раскрывает личность и эхо, но события «в любой момент» может продолжать использовать.</p>
+              </article>
+              <article class="rule-card panel">
+                <span>04</span>
+                <h3>События</h3>
+                <p>Событие может быть сыграно в свой ход, в любой момент, немедленно или как постоянный эффект. В конце хода держи не больше 2 событий.</p>
+              </article>
+            </div>
+
+            <article class="wide-rule panel" id="rule-weapons">
+              <div>
+                <span class="section-code">WEAPONS / OPEN + HIDDEN</span>
+                <h3>Оружие как публичное давление</h3>
+                <p>Открытым оружием может вооружиться любой игрок. Закрытое появляется при особых условиях, например через события. Перед игроком может быть только одно активное оружие, если карта не говорит иначе.</p>
+              </div>
+              <div class="weapon-strip">
+                <span>Клевета</span>
+                <span>Дуэль</span>
+                <span>Подсыпать яд</span>
+                <span>Сыворотка правды</span>
+              </div>
+            </article>
+
+            <article class="victory panel" id="rule-victory">
+              <div class="example-head">
+                <span class="section-code">VICTORY / FACTIONS</span>
+                <h3>Победа фракций</h3>
+              </div>
+              <div class="victory-grid">
+                <p><b>Военные</b><span>жив хотя бы один военный, уничтожены все, кроме учёных</span></p>
+                <p><b>Творцы</b><span>жив хотя бы один творец, уничтожены все, кроме тайного общества</span></p>
+                <p><b>Политики</b><span>жив хотя бы один политик, уничтожены все, кроме творцов</span></p>
+                <p><b>Учёные</b><span>жив хотя бы один учёный, уничтожены все остальные</span></p>
+                <p><b>Тайное общество</b><span>в живых остался ровно один игрок, и он принадлежит тайному обществу</span></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="cards" data-page="cards">
+        <div class="cards-console panel">
+          <div class="cards-header">
+            <div>
+              <span class="section-code">CARD ARCHIVE / ACTIVE</span>
+              <h2>Картотека симуляции</h2>
+              <p>Слева выбирается тип карты. После выбора открывается движущийся канал подтипов, а справа выводится карта из утверждённой библиотеки и краткая расшифровка её роли в системе.</p>
+            </div>
+            <div class="archive-status">
+              <span>ACCESS LEVEL</span>
+              <b>ARCHIVE NODE</b>
+            </div>
+          </div>
+
+          <div class="cards-system">
+            <aside class="card-type-column" aria-label="Тип карты">
+              <div class="rail-caption">TYPE SELECTOR</div>
+              <div id="cardTypeColumn" class="type-buttons"></div>
+            </aside>
+
+            <aside class="subtype-column" aria-label="Подтип карты">
+              <div class="rail-caption">SUBTYPE CHANNEL</div>
+              <div class="subtype-viewport">
+                <div id="subtypeColumn" class="subtype-buttons"></div>
+              </div>
+            </aside>
+
+            <article class="card-output" id="cardOutput" aria-live="polite"></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="lore" data-page="lore">
+        <div class="lore-layout lore-compact">
+          <article class="lore-main panel">
+            <span class="section-code">WORLD / PROJECT TEMPORARIUM</span>
+            <h2>Мир, где прошлое обучает машину</h2>
+            <p>Проект «Темпорариум» был создан, чтобы сформировать искусственную личность внутри искусственного интеллекта. Для совершенствования система запускала тысячи итераций борьбы, сталкивая синтетические личности друг с другом и наблюдая, какие решения выдерживают давление цикла.</p>
+            <p>В качестве основы взяли людей, сильнее всего повлиявших на историю и развитие цивилизации. Их биографии были разобраны до мельчайших следов, но точного восстановления не получилось: пробелы в памяти, противоречивые источники и несовместимые версии событий ломали симуляцию.</p>
+            <p>Чтобы сохранить личности от разрушения, учёные заполнили пустоты ложными воспоминаниями — «эхом». Теперь каждая личность внутри системы борется не только с другими участниками, но и с чужими фрагментами памяти, которые могут изменить её фракцию, цели и самоощущение.</p>
+            <p>Каждая партия — очередная итерация эксперимента. Машина проверяет, какие союзы, предательства и жертвы способны приблизить её к главному вопросу проекта: можно ли собрать жизнь из памяти, конфликта и выбора.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="contacts" data-page="contacts">
+        <div class="contact-layout contact-compact contact-only">
+          <article class="contact-copy panel">
+            <span class="section-code">CONTACT / PROJECT CHANNELS</span>
+            <h2>Контакты проекта</h2>
+            <p>Для тестовых партий, демонстраций, партнёрских предложений и вопросов по материалам «Темпорариума» используй официальные каналы связи.</p>
+            <div class="contact-lines">
+              <span><b>Почта</b> hello@temporarium.game</span>
+              <span><b>Telegram</b> @temporarium_game</span>
+              <span><b>Статус</b> прототип / бета-тест</span>
+              <span><b>Направление</b> настольная игра / симуляция личности</span>
+            </div>
+          </article>
+
+          <aside class="contact-signal panel" aria-label="Служебный статус проекта">
+            <span class="section-code">PUBLIC NODE / ACTIVE</span>
+            <h3>Центр связи</h3>
+            <p>Коммуникация по проекту ведётся напрямую. Раздел не собирает пользовательские данные и не хранит локальные заявки.</p>
+            <div class="signal-grid">
+              <span>PROTOTYPE</span>
+              <span>FIELD TEST</span>
+              <span>VISUAL SYSTEM</span>
+              <span>RULES 0.9</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
